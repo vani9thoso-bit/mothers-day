@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mother's Love Webpage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Audio -->
+    <audio id="background-song" loop>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Control Button -->
+    <button id="music-btn" class="music-btn">🔊 Play Song</button>
+
+    <!-- Floating Hearts Background -->
+    <div class="hearts-background">
+        <div class="heart">❤️</div>
+        <div class="heart">💖</div>
+        <div class="heart">💕</div>
+        <div class="heart">💗</div>
+        <div class="heart">💓</div>
+        <div class="heart">💞</div>
+        <div class="heart">💘</div>
+        <div class="heart">💝</div>
+        <div class="heart">💟</div>
+        <div class="heart">❣️</div>
+    </div>
+
+    <!-- Login Section -->
+    <section id="login-section" class="section active">
+        <div class="glass-card">
+            <h1>Hello Mumma ❤️</h1>
+            <input type="password" id="password-input" placeholder="Enter password..." class="input-field">
+            <button id="login-btn" class="btn">Login</button>
+            <p id="error-msg" class="error-msg"></p>
+        </div>
+    </section>
+
+    <!-- Note Section -->
+    <section id="note-section" class="section">
+        <div class="glass-card note-card">
+            <p class="note-text">
+                Mumma, thank you for always loving, supporting, and caring for me. You are the most beautiful part of my life and my biggest strength. Your love makes every difficult day easier and every happy moment more special. I am truly blessed to have you in my life. ❤️
+            </p>
+            <button id="next-to-slideshow" class="btn">Next</button>
+        </div>
+    </section>
+
+    <!-- Slideshow Section -->
+    <section id="slideshow-section" class="section">
+        <div class="glass-card slideshow-card">
+            <div class="slideshow-container">
+                <img id="slideshow-image" src="photo1.jpg" alt="Photo">
+                <div class="floating-hearts">
+                    <span class="small-heart">💖</span>
+                    <span class="small-heart">💕</span>
+                    <span class="small-heart">💗</span>
+                    <span class="small-heart">💓</span>
+                </div>
+            </div>
+            <div class="counter">Photo 1 of 8</div>
+            <p id="photo-quote" class="quote"></p>
+            <div class="slideshow-controls">
+                <button id="prev-btn" class="btn">Previous</button>
+                <button id="next-btn" class="btn">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Note Section -->
+    <section id="final-section" class="section">
+        <div class="glass-card final-card">
+            <h2 class="happy-mothers-day">Happy Mother's Day Mumma! 🎉❤️</h2>
+            <p class="love-message">I love you sooooooo muccchhh! 💕💖💗💓💞💘</p>
+            <div class="ending-hearts">
+                <span class="big-heart">💖</span>
+                <span class="big-heart">💕</span>
+                <span class="big-heart">💗</span>
+                <span class="big-heart">💓</span>
+                <span class="big-heart">💞</span>
+                <span class="big-heart">💘</span>
+                <span class="big-heart">💝</span>
+                <span class="big-heart">❣️</span>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
